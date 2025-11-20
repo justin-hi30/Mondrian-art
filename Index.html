@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mondrian Style</title>
+    <style>
+        .container {
+            width: 748px;
+            height: 748px;
+            display: grid;
+            grid-template-columns: 2fr 3.1fr 0.9fr;
+            grid-template-rows: 3.3fr 2.3fr 0.8fr;
+            gap: 5px;
+            background-color: black;
+        }
+
+        .item {
+            background-color: #ddd; /* Light gray as default */
+        }
+
+        .red {
+            background-color: red;
+        }
+
+        .blue {
+            background-color: blue;
+        }
+
+        .yellow {
+            background-color: yellow;
+        }
+
+        .darkgray {
+            background-color: darkgray;
+        }
+
+        .item1 {
+            grid-column: 1 / 2;
+            grid-row: 1 / 2;
+        }
+
+        .item2 {
+            grid-column: 2 / 4;
+            grid-row: 1 / 2;
+        }
+
+        .item3 {
+            grid-column: 1 / 2;
+            grid-row: 2 / 3;
+        }
+
+        .item4 {
+            grid-column: 2 / 3;
+            grid-row: 2 / 3;
+        }
+
+        .item5 {
+            grid-column: 3 / 4;
+            grid-row: 2 / 3;
+            background-color: blue;
+        }
+
+        .item6 {
+            grid-column: 1 / 2;
+            grid-row: 3 / 4;
+        }
+
+        .item7 {
+            grid-column: 2 / 3;
+            grid-row: 3 / 4;
+            background-color: yellow;
+        }
+
+        .item8 {
+            grid-column: 3 / 4;
+            grid-row: 3 / 4;
+            background-color: darkgray;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item item1 red"></div>
+        <div class="item item2"></div>
+        <div class="item item3"></div>
+        <div class="item item4"></div>
+        <div class="item item5"></div>
+        <div class="item item6"></div>
+        <div class="item item7"></div>
+        <div class="item item8"></div>
+    </div>
+</body>
+</html>
